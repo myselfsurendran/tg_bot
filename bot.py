@@ -8,8 +8,8 @@ from telegram.ext import CommandHandler
 
 # ===== CONFIG =====
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-GROUP_ID = -5183242361   # test group
-# GROUP_ID = -5029877561 #main group
+# GROUP_ID = -5183242361   # test group
+GROUP_ID = -5029877561 #main group
 REQUIRED_TEXT = "Read 2 pages today"
 
 UTC = pytz.UTC
@@ -153,4 +153,5 @@ app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, track_message))
 app.add_handler(CommandHandler("status", status))
 app.add_handler(CommandHandler("score", score))
 app.run_polling()
+
 
